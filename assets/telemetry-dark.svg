@@ -14,8 +14,8 @@
       @media (prefers-reduced-motion: reduce) { .peak-halo { animation: none !important; } }
     </style>
     <linearGradient id="tbg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F131E"/>
-      <stop offset="100%" stop-color="#141928"/>
+      <stop offset="0%" stop-color="#0B1628"/>
+      <stop offset="100%" stop-color="#101F38"/>
     </linearGradient>
     <clipPath id="tclip_dark">
       <rect x="0.5" y="0.5" width="839" height="215" rx="14"/>
@@ -29,75 +29,75 @@
     <rect width="840" height="216" fill="url(#tbg_dark)"/>
     <line x1="20" y1="1.5" x2="820" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="1"/>
 
-    <text x="26" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.0" fill="#818CF8">ENGINEERING SNAPSHOT  ·  ARCHITECTURE &amp; DELIVERY</text>
+    <text x="26" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.0" fill="#93C5FD">ENGINEERING SNAPSHOT  ·  ARCHITECTURE &amp; DELIVERY</text>
     <circle cx="646.0" cy="26.5" r="3.2" fill="#34D399"/>
-    <text x="814" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#8B95B0">QODRA SYSTEMS · NOV 2026</text>
-    <line x1="24" y1="44" x2="816" y2="44" stroke="#20273C" stroke-width="1"/>
+    <text x="814" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.4" fill="#8FA3C4">QODRA SYSTEMS · DEC 2026</text>
+    <line x1="24" y1="44" x2="816" y2="44" stroke="#1B2E4E" stroke-width="1"/>
 
-    <text x="26" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.6" fill="#8B95B0">2026 PRODUCT DELIVERY</text><line x1="44" y1="84" x2="44" y2="184" stroke="#20273C" stroke-width="1.5"/>
-        <rect x="26" y="73" width="36" height="24" rx="6" fill="#151C2E" stroke="#25304D" stroke-width="1"/>
-        <text x="44" y="88.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#818CF8">Q1</text>
-        <text x="74" y="88.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#8B95B0">Indoor Navigation &amp; Flutter Core</text>
+    <text x="26" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.6" fill="#8FA3C4">2026 PRODUCT DELIVERY</text><line x1="44" y1="84" x2="44" y2="184" stroke="#1B2E4E" stroke-width="1.5"/>
+        <rect x="26" y="73" width="36" height="24" rx="6" fill="#0F203B" stroke="#243C63" stroke-width="1"/>
+        <text x="44" y="88.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#93C5FD">Q1</text>
+        <text x="74" y="88.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#8FA3C4">Indoor Navigation &amp; Flutter Core</text>
         
         
-        <rect x="26" y="105" width="36" height="24" rx="6" fill="#151C2E" stroke="#25304D" stroke-width="1"/>
-        <text x="44" y="120.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#818CF8">Q2</text>
-        <text x="74" y="120.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#8B95B0">Vertical Sector Platforms &amp; UI</text>
+        <rect x="26" y="105" width="36" height="24" rx="6" fill="#0F203B" stroke="#243C63" stroke-width="1"/>
+        <text x="44" y="120.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#93C5FD">Q2</text>
+        <text x="74" y="120.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#8FA3C4">Vertical Sector Platforms &amp; UI</text>
         
         
-        <rect x="26" y="137" width="36" height="24" rx="6" fill="#151C2E" stroke="#25304D" stroke-width="1"/>
-        <text x="44" y="152.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#818CF8">Q3</text>
-        <text x="74" y="152.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#8B95B0">Qodra OS Unified ERP Suite</text>
+        <rect x="26" y="137" width="36" height="24" rx="6" fill="#0F203B" stroke="#243C63" stroke-width="1"/>
+        <text x="44" y="152.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#93C5FD">Q3</text>
+        <text x="74" y="152.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="500" fill="#8FA3C4">Qodra OS Unified ERP Suite</text>
         
         
         <rect x="26" y="169" width="36" height="24" rx="6" fill="#122620" stroke="#1E5240" stroke-width="1"/>
         <text x="44" y="184.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34D399">Q4</text>
-        <text x="74" y="184.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#F8FAFC">Awni AI Agents &amp; Multi-Branch</text>
+        <text x="74" y="184.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600" fill="#F1F5F8">Awni AI Agents &amp; Multi-Branch</text>
         <circle cx="356" cy="181" r="3.8" fill="#34D399" class="peak-halo"/><circle cx="356" cy="181" r="3.2" fill="#34D399"/>
         
 
-    <line x1="378" y1="56" x2="378" y2="196" stroke="#20273C" stroke-width="1"/>
-    <line x1="620" y1="56" x2="620" y2="196" stroke="#20273C" stroke-width="1"/>
+    <line x1="378" y1="56" x2="378" y2="196" stroke="#1B2E4E" stroke-width="1"/>
+    <line x1="620" y1="56" x2="620" y2="196" stroke="#1B2E4E" stroke-width="1"/>
 
-    <line x1="390" y1="128" x2="608" y2="128" stroke="#20273C" stroke-width="1"/>
-    <line x1="500" y1="62" x2="500" y2="190" stroke="#20273C" stroke-width="1"/>
+    <line x1="390" y1="128" x2="608" y2="128" stroke="#1B2E4E" stroke-width="1"/>
+    <line x1="500" y1="62" x2="500" y2="190" stroke="#1B2E4E" stroke-width="1"/>
     
-        <text x="392" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#818CF8">4.5M+</text>
-        <text x="392" y="113" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.3" fill="#8B95B0">LINES OF CODE</text>
+        <text x="392" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#93C5FD">4.5M+</text>
+        <text x="392" y="113" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.3" fill="#8FA3C4">LINES OF CODE</text>
         
         <text x="512" y="96" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#34D399">25+</text>
-        <text x="512" y="113" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.3" fill="#8B95B0">QODRA OS MODULES</text>
+        <text x="512" y="113" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.3" fill="#8FA3C4">QODRA OS MODULES</text>
         
-        <text x="392" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#F8FAFC">32</text>
-        <text x="392" y="183" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.3" fill="#8B95B0">REPOSITORIES</text>
+        <text x="392" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#F1F5F8">32</text>
+        <text x="392" y="183" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.3" fill="#8FA3C4">REPOSITORIES</text>
         
-        <text x="512" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#F8FAFC">9+</text>
-        <text x="512" y="183" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.3" fill="#8B95B0">INDUSTRY SECTORS</text>
+        <text x="512" y="166" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="22" font-weight="700" letter-spacing="-0.5" fill="#F1F5F8">9+</text>
+        <text x="512" y="183" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.0" font-weight="600" letter-spacing="0.3" fill="#8FA3C4">INDUSTRY SECTORS</text>
         
 
-    <text x="634" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.6" fill="#8B95B0">CORE EXPERTISE</text>
-    <rect x="634" y="74" width="180" height="8" rx="4" fill="#1B2236"/>
+    <text x="634" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="600" letter-spacing="0.6" fill="#8FA3C4">CORE EXPERTISE</text>
+    <rect x="634" y="74" width="180" height="8" rx="4" fill="#162742"/>
     <g clip-path="url(#tbar_dark)">
-      <rect x="634.00" y="74" width="106.50" height="8" fill="#6366F1"/><rect x="742.00" y="74" width="41.70" height="8" fill="#34D399"/><rect x="785.20" y="74" width="21.90" height="8" fill="#818CF8"/><rect x="808.60" y="74" width="3.90" height="8" fill="#94A3B8"/>
+      <rect x="634.00" y="74" width="106.50" height="8" fill="#60A5FA"/><rect x="742.00" y="74" width="41.70" height="8" fill="#34D399"/><rect x="785.20" y="74" width="21.90" height="8" fill="#93C5FD"/><rect x="808.60" y="74" width="3.90" height="8" fill="#94A3B8"/>
     </g>
     
-        <circle cx="639" cy="105.5" r="3.5" fill="#6366F1"/>
-        <text x="651" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F8FAFC">Flutter / Dart</text>
-        <text x="814" y="109" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#8B95B0">60%</text>
+        <circle cx="639" cy="105.5" r="3.5" fill="#60A5FA"/>
+        <text x="651" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F8">Flutter / Dart</text>
+        <text x="814" y="109" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#8FA3C4">60%</text>
         
         <circle cx="639" cy="129.5" r="3.5" fill="#34D399"/>
-        <text x="651" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F8FAFC">Kotlin / Swift</text>
-        <text x="814" y="133" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#8B95B0">24%</text>
+        <text x="651" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F8">Kotlin / Swift</text>
+        <text x="814" y="133" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#8FA3C4">24%</text>
         
-        <circle cx="639" cy="153.5" r="3.5" fill="#818CF8"/>
-        <text x="651" y="157" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F8FAFC">HTML &amp; JavaScript</text>
-        <text x="814" y="157" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#8B95B0">13%</text>
+        <circle cx="639" cy="153.5" r="3.5" fill="#93C5FD"/>
+        <text x="651" y="157" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F8">HTML &amp; JavaScript</text>
+        <text x="814" y="157" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#8FA3C4">13%</text>
         
         <circle cx="639" cy="177.5" r="3.5" fill="#94A3B8"/>
-        <text x="651" y="181" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F8FAFC">Python</text>
-        <text x="814" y="181" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#8B95B0">3%</text>
+        <text x="651" y="181" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F8">Python</text>
+        <text x="814" y="181" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.2" font-weight="600" fill="#8FA3C4">3%</text>
         
   </g>
 
-  <rect x="0.5" y="0.5" width="839" height="215" rx="14" fill="none" stroke="#232B42" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="215" rx="14" fill="none" stroke="#1E3356" stroke-width="1"/>
 </svg>

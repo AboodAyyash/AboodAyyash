@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="144" height="38" viewBox="0 0 144 38" role="img" aria-label="WhatsApp">
   <defs>
     <linearGradient id="b_btn-whatsapp_dark" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#0F241D"/>
-      <stop offset="100%" stop-color="#0C1D17"/>
+      <stop offset="0%" stop-color="#0B241E"/>
+      <stop offset="100%" stop-color="#081B17"/>
     </linearGradient>
     <clipPath id="bc_btn-whatsapp_dark">
       <rect x="0.5" y="0.5" width="143" height="37" rx="9"/>
