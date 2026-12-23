@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://qodrasystems.com/en/card/a.ayyash" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=8">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=8">
-      <img alt="Abd-Alrahman Ayyash — Chief Executive Officer at Qodra Systems" src="./assets/hero-dark.svg?v=8" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=9">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=9">
+      <img alt="Abd-Alrahman Ayyash — Chief Executive Officer at Qodra Systems" src="./assets/hero-dark.svg?v=9" width="100%">
     </picture>
   </a>
 </p>
@@ -34,17 +34,17 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg?v=11">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg?v=11">
-    <img alt="Executive Engineering Snapshot — 4.5M+ Lines of Code, 25+ Qodra OS Modules, 9+ Industry Sectors & Core Expertise" src="./assets/telemetry-dark.svg?v=11" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg?v=12">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg?v=12">
+    <img alt="Executive Engineering Snapshot — 4.5M+ Lines of Code, 25+ Qodra OS Modules, 9+ Industry Sectors & Core Expertise" src="./assets/telemetry-dark.svg?v=12" width="100%">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=5">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=5">
-    <img alt="Core Production Stack — Flutter, Dart, HTML, JavaScript, AI & Cloud" src="./assets/stack-dark.svg?v=5" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg?v=6">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg?v=6">
+    <img alt="Core Production Stack — Flutter, Dart, HTML, JavaScript, AI & Cloud" src="./assets/stack-dark.svg?v=6" width="100%">
   </picture>
 </p>
 

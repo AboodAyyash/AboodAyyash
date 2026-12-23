@@ -28,7 +28,7 @@
             
             <rect x="248" y="73" width="59" height="28" rx="7" fill="#0F203B" stroke="#243C63" stroke-width="1"/>
             <text x="277.5" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F8">Swift</text>
-            <circle cx="438" cy="58" r="3.2" fill="#34D399"/><text x="449" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8FA3C4">WEB &amp; INTERFACE</text>
+            <circle cx="438" cy="58" r="3.2" fill="#60A5FA"/><text x="449" y="62" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8FA3C4">WEB &amp; INTERFACE</text>
             <rect x="434" y="73" width="59" height="28" rx="7" fill="#0F203B" stroke="#243C63" stroke-width="1"/>
             <text x="463.5" y="91" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F8">HTML5</text>
             
@@ -52,7 +52,7 @@
             
             <rect x="301" y="143" width="66" height="28" rx="7" fill="#0F203B" stroke="#243C63" stroke-width="1"/>
             <text x="334.0" y="161" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F8">Gemini</text>
-            <circle cx="438" cy="128" r="3.2" fill="#34D399"/><text x="449" y="132" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8FA3C4">CLOUD &amp; DELIVERY</text>
+            <circle cx="438" cy="128" r="3.2" fill="#60A5FA"/><text x="449" y="132" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#8FA3C4">CLOUD &amp; DELIVERY</text>
             <rect x="434" y="143" width="81" height="28" rx="7" fill="#0F203B" stroke="#243C63" stroke-width="1"/>
             <text x="474.5" y="161" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#F1F5F8">Firebase</text>
             
